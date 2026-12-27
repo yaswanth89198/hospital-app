@@ -1,0 +1,6 @@
+{
+  "name": "AnatoScan AI — Human Anatomy Explorer",
+  "description": "Mobile-first human anatomy education atlas and safe, conservative symptom guidance app with interactive layers, organ cutaways, body index search, and optional consented visual observation.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

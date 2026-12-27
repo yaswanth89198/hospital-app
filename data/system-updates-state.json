@@ -1,0 +1,642 @@
+{
+  "schedulerEnabled": true,
+  "intervalHours": 24,
+  "lastAttemptAt": "2026-12-25T10:29:59.765Z",
+  "lastSuccessfulAt": null,
+  "nextScheduledAt": "2026-12-26T10:29:59.765Z",
+  "lastKnownDailyMedDate": "Dec 24, 2026 09:05:47PM EST",
+  "lastKnownAnatomyMtime": null,
+  "pendingReviewCount": 2,
+  "history": [
+    {
+      "id": "upd_1798194599765",
+      "trigger": "startup",
+      "startedAt": "2026-12-25T10:29:53.787Z",
+      "finishedAt": "2026-12-25T10:29:59.765Z",
+      "overallStatus": "failed",
+      "meaningfulChange": true,
+      "changeNote": "One or more daily update checks failed",
+      "checks": [
+        {
+          "id": "maps_api",
+          "label": "Google Maps API health",
+          "status": "healthy",
+          "summary": "Browser VITE_GOOGLE_MAPS_API_KEY is set; optional GOOGLE_MAPS_API_KEY proxy secret is unset.",
+          "requiresReview": false,
+          "checkedAt": "2026-12-25T10:29:53.788Z",
+          "sourceUrl": "https://console.cloud.google.com/google/maps-apis/overview"
+        },
+        {
+          "id": "hospital_source",
+          "label": "Hospital data source availability",
+          "status": "healthy",
+          "summary": "Configured for live on-demand Google Places API (New) lookups with required attribution (no bulk caching).",
+          "requiresReview": false,
+          "checkedAt": "2026-12-25T10:29:53.788Z",
+          "sourceUrl": "https://maps.google.com/"
+        },
+        {
+          "id": "medicine_reference",
+          "label": "Medicine reference updates (NIH DailyMed)",
+          "status": "healthy",
+          "summary": "Official NIH DailyMed REST API v2 reachable (published date: Dec 24, 2026 09:05:47PM EST).",
+          "requiresReview": false,
+          "checkedAt": "2026-12-25T10:29:54.761Z",
+          "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/"
+        },
+        {
+          "id": "anatomy_content",
+          "label": "Anatomy content updates",
+          "status": "failed",
+          "summary": "Missing local 3D anatomy model or catalog file.",
+          "requiresReview": true,
+          "checkedAt": "2026-12-25T10:29:54.761Z"
+        },
+        {
+          "id": "verified_helplines",
+          "label": "Verified helpline review",
+          "status": "warning",
+          "summary": "Unable to reach 112.gov.in from server network. Verify national helpline manually during scheduled reviews.",
+          "requiresReview": true,
+          "checkedAt": "2026-12-25T10:29:59.765Z",
+          "sourceUrl": "https://112.gov.in/"
+        },
+        {
+          "id": "app_security",
+          "label": "Application health & security",
+          "status": "healthy",
+          "summary": "Server running safely (uptime 12s). Unconfigured: VAPID push keys (optional).",
+          "requiresReview": false,
+          "checkedAt": "2026-12-25T10:29:59.765Z"
+        }
+      ]
+    },
+    {
+      "id": "upd_1798193902408",
+      "trigger": "startup",
+      "startedAt": "2026-12-25T10:18:16.428Z",
+      "finishedAt": "2026-12-25T10:18:22.408Z",
+      "overallStatus": "failed",
+      "meaningfulChange": true,
+      "changeNote": "One or more daily update checks failed",
+      "checks": [
+        {
+          "id": "maps_api",
+          "label": "Google Maps API health",
+          "status": "healthy",
+          "summary": "Browser VITE_GOOGLE_MAPS_API_KEY is set; optional GOOGLE_MAPS_API_KEY proxy secret is unset.",
+          "requiresReview": false,
+          "checkedAt": "2026-12-25T10:18:16.428Z",
+          "sourceUrl": "https://console.cloud.google.com/google/maps-apis/overview"
+        },
+        {
+          "id": "hospital_source",
+          "label": "Hospital data source availability",
+          "status": "healthy",
+          "summary": "Configured for live on-demand Google Places API (New) lookups with required attribution (no bulk caching).",
+          "requiresReview": false,
+          "checkedAt": "2026-12-25T10:18:16.428Z",
+          "sourceUrl": "https://maps.google.com/"
+        },
+        {
+          "id": "medicine_reference",
+          "label": "Medicine reference updates (NIH DailyMed)",
+          "status": "healthy",
+          "summary": "Official NIH DailyMed REST API v2 reachable (published date: Dec 24, 2026 09:05:47PM EST).",
+          "requiresReview": false,
+          "checkedAt": "2026-12-25T10:18:17.405Z",
+          "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/"
+        },
+        {
+          "id": "anatomy_content",
+          "label": "Anatomy content updates",
+          "status": "failed",
+          "summary": "Missing local 3D anatomy model or catalog file.",
+          "requiresReview": true,
+          "checkedAt": "2026-12-25T10:18:17.405Z"
+        },
+        {
+          "id": "verified_helplines",
+          "label": "Verified helpline review",
+          "status": "warning",
+          "summary": "Unable to reach 112.gov.in from server network. Verify national helpline manually during scheduled reviews.",
+          "requiresReview": true,
+          "checkedAt": "2026-12-25T10:18:22.408Z",
+          "sourceUrl": "https://112.gov.in/"
+        },
+        {
+          "id": "app_security",
+          "label": "Application health & security",
+          "status": "healthy",
+          "summary": "Server running safely (uptime 12s). Unconfigured: VAPID push keys (optional).",
+          "requiresReview": false,
+          "checkedAt": "2026-12-25T10:18:22.408Z"
+        }
+      ]
+    },
+    {
+      "id": "upd_1798189173546",
+      "trigger": "startup",
+      "startedAt": "2026-12-25T08:59:27.322Z",
+      "finishedAt": "2026-12-25T08:59:33.546Z",
+      "overallStatus": "failed",
+      "meaningfulChange": true,
+      "changeNote": "One or more daily update checks failed",
+      "checks": [
+        {
+          "id": "maps_api",
+          "label": "Google Maps API health",
+          "status": "healthy",
+          "summary": "Browser VITE_GOOGLE_MAPS_API_KEY is set; optional GOOGLE_MAPS_API_KEY proxy secret is unset.",
+          "requiresReview": false,
+          "checkedAt": "2026-12-25T08:59:27.322Z",
+          "sourceUrl": "https://console.cloud.google.com/google/maps-apis/overview"
+        },
+        {
+          "id": "hospital_source",
+          "label": "Hospital data source availability",
+          "status": "healthy",
+          "summary": "Configured for live on-demand Google Places API (New) lookups with required attribution (no bulk caching).",
+          "requiresReview": false,
+          "checkedAt": "2026-12-25T08:59:27.322Z",
+          "sourceUrl": "https://maps.google.com/"
+        },
+        {
+          "id": "medicine_reference",
+          "label": "Medicine reference updates (NIH DailyMed)",
+          "status": "healthy",
+          "summary": "Official NIH DailyMed REST API v2 reachable (published date: Dec 24, 2026 09:05:47PM EST).",
+          "requiresReview": false,
+          "checkedAt": "2026-12-25T08:59:28.544Z",
+          "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/"
+        },
+        {
+          "id": "anatomy_content",
+          "label": "Anatomy content updates",
+          "status": "failed",
+          "summary": "Missing local 3D anatomy model or catalog file.",
+          "requiresReview": true,
+          "checkedAt": "2026-12-25T08:59:28.544Z"
+        },
+        {
+          "id": "verified_helplines",
+          "label": "Verified helpline review",
+          "status": "warning",
+          "summary": "Unable to reach 112.gov.in from server network. Verify national helpline manually during scheduled reviews.",
+          "requiresReview": true,
+          "checkedAt": "2026-12-25T08:59:33.546Z",
+          "sourceUrl": "https://112.gov.in/"
+        },
+        {
+          "id": "app_security",
+          "label": "Application health & security",
+          "status": "healthy",
+          "summary": "Server running safely (uptime 13s). Unconfigured: VAPID push keys (optional).",
+          "requiresReview": false,
+          "checkedAt": "2026-12-25T08:59:33.546Z"
+        }
+      ]
+    },
+    {
+      "id": "upd_1798189077691",
+      "trigger": "startup",
+      "startedAt": "2026-12-25T08:57:51.504Z",
+      "finishedAt": "2026-12-25T08:57:57.690Z",
+      "overallStatus": "failed",
+      "meaningfulChange": true,
+      "changeNote": "One or more daily update checks failed",
+      "checks": [
+        {
+          "id": "maps_api",
+          "label": "Google Maps API health",
+          "status": "healthy",
+          "summary": "Browser VITE_GOOGLE_MAPS_API_KEY is set; optional GOOGLE_MAPS_API_KEY proxy secret is unset.",
+          "requiresReview": false,
+          "checkedAt": "2026-12-25T08:57:51.505Z",
+          "sourceUrl": "https://console.cloud.google.com/google/maps-apis/overview"
+        },
+        {
+          "id": "hospital_source",
+          "label": "Hospital data source availability",
+          "status": "healthy",
+          "summary": "Configured for live on-demand Google Places API (New) lookups with required attribution (no bulk caching).",
+          "requiresReview": false,
+          "checkedAt": "2026-12-25T08:57:51.505Z",
+          "sourceUrl": "https://maps.google.com/"
+        },
+        {
+          "id": "medicine_reference",
+          "label": "Medicine reference updates (NIH DailyMed)",
+          "status": "healthy",
+          "summary": "Official NIH DailyMed REST API v2 reachable (published date: Dec 24, 2026 09:05:47PM EST).",
+          "requiresReview": false,
+          "checkedAt": "2026-12-25T08:57:52.689Z",
+          "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/"
+        },
+        {
+          "id": "anatomy_content",
+          "label": "Anatomy content updates",
+          "status": "failed",
+          "summary": "Missing local 3D anatomy model or catalog file.",
+          "requiresReview": true,
+          "checkedAt": "2026-12-25T08:57:52.689Z"
+        },
+        {
+          "id": "verified_helplines",
+          "label": "Verified helpline review",
+          "status": "warning",
+          "summary": "Unable to reach 112.gov.in from server network. Verify national helpline manually during scheduled reviews.",
+          "requiresReview": true,
+          "checkedAt": "2026-12-25T08:57:57.690Z",
+          "sourceUrl": "https://112.gov.in/"
+        },
+        {
+          "id": "app_security",
+          "label": "Application health & security",
+          "status": "healthy",
+          "summary": "Server running safely (uptime 14s). Unconfigured: VAPID push keys (optional).",
+          "requiresReview": false,
+          "checkedAt": "2026-12-25T08:57:57.690Z"
+        }
+      ]
+    },
+    {
+      "id": "upd_1798188432252",
+      "trigger": "startup",
+      "startedAt": "2026-12-25T08:47:05.809Z",
+      "finishedAt": "2026-12-25T08:47:12.252Z",
+      "overallStatus": "failed",
+      "meaningfulChange": true,
+      "changeNote": "NIH DailyMed metadata updated (Dec 24, 2026 09:05:47PM EST); One or more daily update checks failed",
+      "checks": [
+        {
+          "id": "maps_api",
+          "label": "Google Maps API health",
+          "status": "healthy",
+          "summary": "Browser VITE_GOOGLE_MAPS_API_KEY is set; optional GOOGLE_MAPS_API_KEY proxy secret is unset.",
+          "requiresReview": false,
+          "checkedAt": "2026-12-25T08:47:05.809Z",
+          "sourceUrl": "https://console.cloud.google.com/google/maps-apis/overview"
+        },
+        {
+          "id": "hospital_source",
+          "label": "Hospital data source availability",
+          "status": "healthy",
+          "summary": "Configured for live on-demand Google Places API (New) lookups with required attribution (no bulk caching).",
+          "requiresReview": false,
+          "checkedAt": "2026-12-25T08:47:05.809Z",
+          "sourceUrl": "https://maps.google.com/"
+        },
+        {
+          "id": "medicine_reference",
+          "label": "Medicine reference updates (NIH DailyMed)",
+          "status": "pending_review",
+          "summary": "New DailyMed registry publication detected (Dec 24, 2026 09:05:47PM EST). Queued for qualified clinical review before curated updates.",
+          "requiresReview": true,
+          "checkedAt": "2026-12-25T08:47:07.246Z",
+          "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/"
+        },
+        {
+          "id": "anatomy_content",
+          "label": "Anatomy content updates",
+          "status": "failed",
+          "summary": "Missing local 3D anatomy model or catalog file.",
+          "requiresReview": true,
+          "checkedAt": "2026-12-25T08:47:07.246Z"
+        },
+        {
+          "id": "verified_helplines",
+          "label": "Verified helpline review",
+          "status": "warning",
+          "summary": "Unable to reach 112.gov.in from server network. Verify national helpline manually during scheduled reviews.",
+          "requiresReview": true,
+          "checkedAt": "2026-12-25T08:47:12.252Z",
+          "sourceUrl": "https://112.gov.in/"
+        },
+        {
+          "id": "app_security",
+          "label": "Application health & security",
+          "status": "healthy",
+          "summary": "Server running safely (uptime 13s). Unconfigured: VAPID push keys (optional).",
+          "requiresReview": false,
+          "checkedAt": "2026-12-25T08:47:12.252Z"
+        }
+      ]
+    },
+    {
+      "id": "upd_1798136868788",
+      "trigger": "startup",
+      "startedAt": "2026-12-24T18:27:42.829Z",
+      "finishedAt": "2026-12-24T18:27:48.788Z",
+      "overallStatus": "failed",
+      "meaningfulChange": true,
+      "changeNote": "One or more daily update checks failed",
+      "checks": [
+        {
+          "id": "maps_api",
+          "label": "Google Maps API health",
+          "status": "healthy",
+          "summary": "Browser VITE_GOOGLE_MAPS_API_KEY is set; optional GOOGLE_MAPS_API_KEY proxy secret is unset.",
+          "requiresReview": false,
+          "checkedAt": "2026-12-24T18:27:42.830Z",
+          "sourceUrl": "https://console.cloud.google.com/google/maps-apis/overview"
+        },
+        {
+          "id": "hospital_source",
+          "label": "Hospital data source availability",
+          "status": "healthy",
+          "summary": "Configured for live on-demand Google Places API (New) lookups with required attribution (no bulk caching).",
+          "requiresReview": false,
+          "checkedAt": "2026-12-24T18:27:42.830Z",
+          "sourceUrl": "https://maps.google.com/"
+        },
+        {
+          "id": "medicine_reference",
+          "label": "Medicine reference updates (NIH DailyMed)",
+          "status": "healthy",
+          "summary": "Official NIH DailyMed REST API v2 reachable (published date: Dec 23, 2026 10:19:43PM EST).",
+          "requiresReview": false,
+          "checkedAt": "2026-12-24T18:27:43.785Z",
+          "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/"
+        },
+        {
+          "id": "anatomy_content",
+          "label": "Anatomy content updates",
+          "status": "failed",
+          "summary": "Missing local 3D anatomy model or catalog file.",
+          "requiresReview": true,
+          "checkedAt": "2026-12-24T18:27:43.785Z"
+        },
+        {
+          "id": "verified_helplines",
+          "label": "Verified helpline review",
+          "status": "warning",
+          "summary": "Unable to reach 112.gov.in from server network. Verify national helpline manually during scheduled reviews.",
+          "requiresReview": true,
+          "checkedAt": "2026-12-24T18:27:48.788Z",
+          "sourceUrl": "https://112.gov.in/"
+        },
+        {
+          "id": "app_security",
+          "label": "Application health & security",
+          "status": "healthy",
+          "summary": "Server running safely (uptime 13s). Unconfigured: VAPID push keys (optional).",
+          "requiresReview": false,
+          "checkedAt": "2026-12-24T18:27:48.788Z"
+        }
+      ]
+    },
+    {
+      "id": "upd_1798136849635",
+      "trigger": "startup",
+      "startedAt": "2026-12-24T18:27:23.673Z",
+      "finishedAt": "2026-12-24T18:27:29.635Z",
+      "overallStatus": "failed",
+      "meaningfulChange": true,
+      "changeNote": "One or more daily update checks failed",
+      "checks": [
+        {
+          "id": "maps_api",
+          "label": "Google Maps API health",
+          "status": "healthy",
+          "summary": "Browser VITE_GOOGLE_MAPS_API_KEY is set; optional GOOGLE_MAPS_API_KEY proxy secret is unset.",
+          "requiresReview": false,
+          "checkedAt": "2026-12-24T18:27:23.674Z",
+          "sourceUrl": "https://console.cloud.google.com/google/maps-apis/overview"
+        },
+        {
+          "id": "hospital_source",
+          "label": "Hospital data source availability",
+          "status": "healthy",
+          "summary": "Configured for live on-demand Google Places API (New) lookups with required attribution (no bulk caching).",
+          "requiresReview": false,
+          "checkedAt": "2026-12-24T18:27:23.674Z",
+          "sourceUrl": "https://maps.google.com/"
+        },
+        {
+          "id": "medicine_reference",
+          "label": "Medicine reference updates (NIH DailyMed)",
+          "status": "healthy",
+          "summary": "Official NIH DailyMed REST API v2 reachable (published date: Dec 23, 2026 10:19:43PM EST).",
+          "requiresReview": false,
+          "checkedAt": "2026-12-24T18:27:24.633Z",
+          "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/"
+        },
+        {
+          "id": "anatomy_content",
+          "label": "Anatomy content updates",
+          "status": "failed",
+          "summary": "Missing local 3D anatomy model or catalog file.",
+          "requiresReview": true,
+          "checkedAt": "2026-12-24T18:27:24.633Z"
+        },
+        {
+          "id": "verified_helplines",
+          "label": "Verified helpline review",
+          "status": "warning",
+          "summary": "Unable to reach 112.gov.in from server network. Verify national helpline manually during scheduled reviews.",
+          "requiresReview": true,
+          "checkedAt": "2026-12-24T18:27:29.635Z",
+          "sourceUrl": "https://112.gov.in/"
+        },
+        {
+          "id": "app_security",
+          "label": "Application health & security",
+          "status": "healthy",
+          "summary": "Server running safely (uptime 13s). Unconfigured: VAPID push keys (optional).",
+          "requiresReview": false,
+          "checkedAt": "2026-12-24T18:27:29.635Z"
+        }
+      ]
+    },
+    {
+      "id": "upd_1798136812865",
+      "trigger": "startup",
+      "startedAt": "2026-12-24T18:26:46.684Z",
+      "finishedAt": "2026-12-24T18:26:52.865Z",
+      "overallStatus": "failed",
+      "meaningfulChange": true,
+      "changeNote": "One or more daily update checks failed",
+      "checks": [
+        {
+          "id": "maps_api",
+          "label": "Google Maps API health",
+          "status": "healthy",
+          "summary": "Browser VITE_GOOGLE_MAPS_API_KEY is set; optional GOOGLE_MAPS_API_KEY proxy secret is unset.",
+          "requiresReview": false,
+          "checkedAt": "2026-12-24T18:26:46.684Z",
+          "sourceUrl": "https://console.cloud.google.com/google/maps-apis/overview"
+        },
+        {
+          "id": "hospital_source",
+          "label": "Hospital data source availability",
+          "status": "healthy",
+          "summary": "Configured for live on-demand Google Places API (New) lookups with required attribution (no bulk caching).",
+          "requiresReview": false,
+          "checkedAt": "2026-12-24T18:26:46.684Z",
+          "sourceUrl": "https://maps.google.com/"
+        },
+        {
+          "id": "medicine_reference",
+          "label": "Medicine reference updates (NIH DailyMed)",
+          "status": "healthy",
+          "summary": "Official NIH DailyMed REST API v2 reachable (published date: Dec 23, 2026 10:19:43PM EST).",
+          "requiresReview": false,
+          "checkedAt": "2026-12-24T18:26:47.862Z",
+          "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/"
+        },
+        {
+          "id": "anatomy_content",
+          "label": "Anatomy content updates",
+          "status": "failed",
+          "summary": "Missing local 3D anatomy model or catalog file.",
+          "requiresReview": true,
+          "checkedAt": "2026-12-24T18:26:47.862Z"
+        },
+        {
+          "id": "verified_helplines",
+          "label": "Verified helpline review",
+          "status": "warning",
+          "summary": "Unable to reach 112.gov.in from server network. Verify national helpline manually during scheduled reviews.",
+          "requiresReview": true,
+          "checkedAt": "2026-12-24T18:26:52.865Z",
+          "sourceUrl": "https://112.gov.in/"
+        },
+        {
+          "id": "app_security",
+          "label": "Application health & security",
+          "status": "healthy",
+          "summary": "Server running safely (uptime 12s). Unconfigured: VAPID push keys (optional).",
+          "requiresReview": false,
+          "checkedAt": "2026-12-24T18:26:52.865Z"
+        }
+      ]
+    },
+    {
+      "id": "upd_1798136361403",
+      "trigger": "startup",
+      "startedAt": "2026-12-24T18:19:15.232Z",
+      "finishedAt": "2026-12-24T18:19:21.403Z",
+      "overallStatus": "failed",
+      "meaningfulChange": true,
+      "changeNote": "One or more daily update checks failed",
+      "checks": [
+        {
+          "id": "maps_api",
+          "label": "Google Maps API health",
+          "status": "healthy",
+          "summary": "Browser VITE_GOOGLE_MAPS_API_KEY is set; optional GOOGLE_MAPS_API_KEY proxy secret is unset.",
+          "requiresReview": false,
+          "checkedAt": "2026-12-24T18:19:15.232Z",
+          "sourceUrl": "https://console.cloud.google.com/google/maps-apis/overview"
+        },
+        {
+          "id": "hospital_source",
+          "label": "Hospital data source availability",
+          "status": "healthy",
+          "summary": "Configured for live on-demand Google Places API (New) lookups with required attribution (no bulk caching).",
+          "requiresReview": false,
+          "checkedAt": "2026-12-24T18:19:15.232Z",
+          "sourceUrl": "https://maps.google.com/"
+        },
+        {
+          "id": "medicine_reference",
+          "label": "Medicine reference updates (NIH DailyMed)",
+          "status": "healthy",
+          "summary": "Official NIH DailyMed REST API v2 reachable (published date: Dec 23, 2026 10:19:43PM EST).",
+          "requiresReview": false,
+          "checkedAt": "2026-12-24T18:19:16.401Z",
+          "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/"
+        },
+        {
+          "id": "anatomy_content",
+          "label": "Anatomy content updates",
+          "status": "failed",
+          "summary": "Missing local 3D anatomy model or catalog file.",
+          "requiresReview": true,
+          "checkedAt": "2026-12-24T18:19:16.401Z"
+        },
+        {
+          "id": "verified_helplines",
+          "label": "Verified helpline review",
+          "status": "warning",
+          "summary": "Unable to reach 112.gov.in from server network. Verify national helpline manually during scheduled reviews.",
+          "requiresReview": true,
+          "checkedAt": "2026-12-24T18:19:21.403Z",
+          "sourceUrl": "https://112.gov.in/"
+        },
+        {
+          "id": "app_security",
+          "label": "Application health & security",
+          "status": "healthy",
+          "summary": "Server running safely (uptime 12s). Unconfigured: VAPID push keys (optional).",
+          "requiresReview": false,
+          "checkedAt": "2026-12-24T18:19:21.403Z"
+        }
+      ]
+    },
+    {
+      "id": "upd_1798122941222",
+      "trigger": "startup",
+      "startedAt": "2026-12-24T14:35:34.996Z",
+      "finishedAt": "2026-12-24T14:35:41.222Z",
+      "overallStatus": "failed",
+      "meaningfulChange": true,
+      "changeNote": "One or more daily update checks failed",
+      "checks": [
+        {
+          "id": "maps_api",
+          "label": "Google Maps API health",
+          "status": "healthy",
+          "summary": "Browser VITE_GOOGLE_MAPS_API_KEY is set; optional GOOGLE_MAPS_API_KEY proxy secret is unset.",
+          "requiresReview": false,
+          "checkedAt": "2026-12-24T14:35:34.996Z",
+          "sourceUrl": "https://console.cloud.google.com/google/maps-apis/overview"
+        },
+        {
+          "id": "hospital_source",
+          "label": "Hospital data source availability",
+          "status": "healthy",
+          "summary": "Configured for live on-demand Google Places API (New) lookups with required attribution (no bulk caching).",
+          "requiresReview": false,
+          "checkedAt": "2026-12-24T14:35:34.996Z",
+          "sourceUrl": "https://maps.google.com/"
+        },
+        {
+          "id": "medicine_reference",
+          "label": "Medicine reference updates (NIH DailyMed)",
+          "status": "healthy",
+          "summary": "Official NIH DailyMed REST API v2 reachable (published date: Dec 23, 2026 10:19:43PM EST).",
+          "requiresReview": false,
+          "checkedAt": "2026-12-24T14:35:36.220Z",
+          "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/"
+        },
+        {
+          "id": "anatomy_content",
+          "label": "Anatomy content updates",
+          "status": "failed",
+          "summary": "Missing local 3D anatomy model or catalog file.",
+          "requiresReview": true,
+          "checkedAt": "2026-12-24T14:35:36.220Z"
+        },
+        {
+          "id": "verified_helplines",
+          "label": "Verified helpline review",
+          "status": "warning",
+          "summary": "Unable to reach 112.gov.in from server network. Verify national helpline manually during scheduled reviews.",
+          "requiresReview": true,
+          "checkedAt": "2026-12-24T14:35:41.222Z",
+          "sourceUrl": "https://112.gov.in/"
+        },
+        {
+          "id": "app_security",
+          "label": "Application health & security",
+          "status": "healthy",
+          "summary": "Server running safely (uptime 13s). Unconfigured: VAPID push keys (optional).",
+          "requiresReview": false,
+          "checkedAt": "2026-12-24T14:35:41.222Z"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+Allow: /privacy.html
+Allow: /terms.html
+Disallow: /api/
+Disallow: /account
+Disallow: /reports
+Disallow: /prescriptions
+Disallow: /uploads
+Disallow: /my-op
+Disallow: /dashboard
+
+Sitemap: /sitemap.xml
